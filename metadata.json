@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "DreamPixel Technology",
+  "description": "Digital agency, digital products marketplace, utility tools hub, and pro software ecosystem for DreamPixel Technology (dreampixeltechnology.in).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
