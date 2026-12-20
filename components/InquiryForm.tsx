@@ -67,9 +67,9 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
   return (
     <form onSubmit={handleSubmit} className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm space-y-5">
       <div>
-        <h2 className="text-xl font-bold text-slate-900">Share your project brief</h2>
+        <h2 className="text-xl font-bold text-slate-900">Tell us about your project</h2>
         <p className="mt-1 text-sm text-slate-600">
-          Submitted briefs are stored directly in our Hostinger MySQL inbox with server-side validation.
+          Share your goals below and our team will reach out on WhatsApp or email within 24 hours.
         </p>
       </div>
 
@@ -98,7 +98,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Amit Verma"
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           />
         </div>
         <div>
@@ -112,7 +112,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@company.in"
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           />
         </div>
       </div>
@@ -129,7 +129,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 9876543210"
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           />
         </div>
         <div>
@@ -142,7 +142,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             value={businessName}
             onChange={(e) => setBusinessName(e.target.value)}
             placeholder="Optional"
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           />
         </div>
       </div>
@@ -156,7 +156,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             id="inq-service"
             value={serviceType}
             onChange={(e) => setServiceType(e.target.value)}
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           >
             {SERVICE_OPTIONS.map((opt) => (
               <option key={opt.value} value={opt.value}>
@@ -173,7 +173,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
             id="inq-budget"
             value={budgetBand}
             onChange={(e) => setBudgetBand(e.target.value)}
-            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           >
             <option value="">Select range (optional)</option>
             <option value="under_15k">Under ₹15,000</option>
@@ -196,7 +196,7 @@ export default function InquiryForm({ defaultService = 'website_development' }: 
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Tell us what you are building, target launch timeline, and goals..."
-          className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
         />
       </div>
 

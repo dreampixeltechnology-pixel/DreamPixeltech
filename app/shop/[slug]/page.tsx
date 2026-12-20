@@ -32,7 +32,7 @@ export async function generateMetadata({
   const { slug } = await params;
   return {
     title: `Product: ${slug}`,
-    description: 'View digital product specifications and server-verified checkout details.',
+    description: 'View digital product details and secure checkout options.',
   };
 }
 
@@ -72,7 +72,7 @@ export default async function ProductDetailPage({
     if (err instanceof DatabaseUnavailableError) {
       dbError = err.message;
     } else {
-      dbError = 'Unable to load product record from MySQL right now.';
+      dbError = 'Unable to load product details right now. Please try again in a moment.';
     }
   }
 
@@ -86,7 +86,7 @@ export default async function ProductDetailPage({
 
         {dbError && (
           <div className="rounded-2xl border border-amber-200 bg-amber-50 p-8 text-center">
-            <h1 className="text-xl font-bold text-slate-900">Database connection required</h1>
+            <h1 className="text-xl font-bold text-slate-900">Store temporarily refreshing</h1>
             <p className="mt-2 text-sm text-slate-700">{dbError}</p>
           </div>
         )}
@@ -94,7 +94,7 @@ export default async function ProductDetailPage({
         {!dbError && !product && (
           <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
             <h1 className="text-2xl font-bold text-slate-900">Product not found</h1>
-            <p className="mt-2 text-sm text-slate-600">This item is not currently published in the shop database.</p>
+            <p className="mt-2 text-sm text-slate-600">This item is not currently available in our shop.</p>
           </div>
         )}
 
@@ -115,7 +115,7 @@ export default async function ProductDetailPage({
             </div>
 
             <div className="lg:col-span-6 flex flex-col">
-              <p className="font-mono text-xs uppercase tracking-wider text-[#4F46E5] mb-2">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#F97316] mb-2">
                 {PRODUCT_CATEGORY_LABELS[product.category] || product.category}
                 {product.file_format ? ` · ${product.file_format}` : ''}
               </p>
@@ -151,7 +151,7 @@ export default async function ProductDetailPage({
                 </Link>
                 <p className="flex items-center justify-center gap-1.5 text-xs text-slate-500">
                   <ShieldCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
-                  Server-verified payment via Razorpay or Cashfree
+                  Safe payment via Razorpay or Cashfree
                 </p>
               </div>
             </div>

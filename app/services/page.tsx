@@ -6,22 +6,22 @@ import { AGENCY_SERVICES, PROCESS_STEPS } from '@/lib/site-data';
 export const metadata: Metadata = {
   title: 'Agency Services',
   description:
-    'Digital marketing, custom Next.js website development, AI automation workflows, and remote data operations for Indian businesses.',
+    'Digital marketing, custom website development, workflow automation, and remote data operations for Indian businesses.',
 };
 
 export default function ServicesPage() {
   return (
-    <div className="bg-[#F8FAFC] text-slate-900">
-      <section className="bg-obsidian-grid border-b border-slate-800 text-white">
+    <div className="bg-white text-[#0C1A33]">
+      <section className="bg-[#F7F8FA] border-b border-slate-200 text-[#0C1A33]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#06B6D4] mb-3">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#F97316] mb-3">
             DreamPixel Agency
           </p>
-          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white max-w-3xl">
-            Digital systems engineered to convert traffic into paying customers
+          <h1 className="text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-[#0C1A33] max-w-3xl">
+            Digital systems built to convert visitors into paying customers
           </h1>
-          <p className="mt-4 max-w-2xl text-base sm:text-lg text-slate-300 leading-relaxed">
-            Every engagement pairs mobile-first speed with clean database architecture, server-side security, and clear business KPIs.
+          <p className="mt-4 max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
+            Every project combines mobile-friendly design, fast loading speed, and clear growth goals built around your business.
           </p>
         </div>
       </section>
@@ -33,19 +33,19 @@ export default function ServicesPage() {
             className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm grid grid-cols-1 gap-8 lg:grid-cols-12"
           >
             <div className="lg:col-span-5 space-y-3">
-              <p className="font-mono text-xs font-semibold text-[#F97316]">
+              <p className="text-xs font-semibold text-[#F97316] tabular-nums">
                 {service.index}. · {service.timeline}
               </p>
-              <h2 className="text-2xl font-bold text-slate-900">{service.title}</h2>
+              <h2 className="text-2xl font-bold tracking-[-0.02em] text-[#0C1A33]">{service.title}</h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">{service.summary}</p>
-              <p className="pt-2 text-sm font-semibold text-slate-900">{service.outcome}</p>
+              <p className="pt-2 text-sm font-semibold text-[#0C1A33]">{service.outcome}</p>
               <div className="pt-3">
                 <Link
                   href={`/contact?service=${service.id}`}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#0B1222] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1E293B] transition-colors"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#0C1A33] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#172A4F] transition-colors"
                 >
                   Book This Service
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowUpRight className="h-4 w-4 text-[#F97316]" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -56,7 +56,7 @@ export default function ServicesPage() {
               <ul className="space-y-3">
                 {service.deliverables.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm sm:text-base text-slate-700">
-                    <Check className="h-4 w-4 shrink-0 text-[#4F46E5] mt-1" aria-hidden="true" />
+                    <Check className="h-4 w-4 shrink-0 text-[#F97316] mt-1" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}

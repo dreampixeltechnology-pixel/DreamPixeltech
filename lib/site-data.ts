@@ -45,7 +45,7 @@ export const SITE_CONFIG = {
   whatsappPrefill: 'Hi DreamPixel Technology, I would like to discuss a digital project.',
   tagline: 'We Build Digital Systems That Bring Real Customers',
   subheadline:
-    'Web development, performance marketing, AI automation, digital packs, and license-ready business software built for Indian founders, CSC operators, and growing teams.',
+    'Websites, performance marketing, smart automation, ready digital packs, and business software built for Indian founders, print studios, and growing teams.',
 };
 
 export function getWhatsAppUrl(message?: string): string {
@@ -61,14 +61,14 @@ export const AGENCY_SERVICES: AgencyService[] = [
     title: 'Digital Marketing & Local Growth',
     shortTitle: 'Digital Marketing',
     summary:
-      'Targeted Meta Ads, Google Search campaigns, Local SEO, and WhatsApp lead funnels structured around real cost-per-lead instead of vanity impressions.',
+      'Targeted Meta Ads, Google Search campaigns, Local SEO, and WhatsApp lead funnels focused on real enquiries instead of vanity impressions.',
     deliverables: [
       'Meta & Google Ads setup with conversion tracking',
-      'Google Business Profile & regional SEO architecture',
-      'Landing page split testing & WhatsApp routing',
-      'Weekly plain-English ROI reporting',
+      'Google Business Profile & local search optimization',
+      'High-converting landing pages & WhatsApp routing',
+      'Weekly plain-English ROI & lead reports',
     ],
-    outcome: 'Predictable inbound enquiries from your service city or pan-India market.',
+    outcome: 'Steady inbound enquiries from your service city or pan-India market.',
     timeline: 'Launch in 7–10 days',
   },
   {
@@ -77,14 +77,14 @@ export const AGENCY_SERVICES: AgencyService[] = [
     title: 'Website & Storefront Development',
     shortTitle: 'Web Development',
     summary:
-      'Mobile-first Next.js business websites, high-converting service funnels, and MySQL-backed e-commerce storefronts tuned for Indian 4G/5G speeds.',
+      'Mobile-first business websites, high-converting service pages, and online stores built to load fast on Indian 4G and 5G networks.',
     deliverables: [
-      'Custom Next.js App Router architecture with technical SEO',
-      'Razorpay & Cashfree payment gateway integration',
-      'Hostinger MySQL & Cloudflare R2 zero-egress media pipeline',
-      'Admin panel, inquiry routing, and Core Web Vitals tuning',
+      'Custom responsive design tailored to your brand',
+      'Smooth UPI, card & NetBanking checkout flows',
+      'Search-friendly structure to rank on Google',
+      'Easy dashboard to manage products, blogs & enquiries',
     ],
-    outcome: 'Fast, credible web presence engineered to convert mobile traffic into paid leads.',
+    outcome: 'A fast, trustworthy website that turns mobile visitors into paying customers.',
     timeline: '2–4 weeks delivery',
   },
   {
@@ -93,14 +93,14 @@ export const AGENCY_SERVICES: AgencyService[] = [
     title: 'AI Agents & Workflow Automation',
     shortTitle: 'AI & Automation',
     summary:
-      'Automated WhatsApp enquiry responders, invoice generation pipelines, lead-sheet syncs, and custom document processors that save hours every day.',
+      'Automated WhatsApp enquiry responders, invoice generation, lead-sheet syncing, and smart customer helpers that save hours every day.',
     deliverables: [
-      'WhatsApp Business & CRM lead auto-qualification flows',
-      'Automated order fulfillment & license key delivery',
-      'Google Sheets, email & webhook operational automations',
-      'Custom AI knowledge assistants for customer support',
+      'WhatsApp auto-reply & lead qualification flows',
+      'Instant order confirmation & license delivery',
+      'Automatic Google Sheets & email notifications',
+      'Custom smart assistants trained on your business FAQ',
     ],
-    outcome: 'Faster response times and repeatable operations without growing manual headcount.',
+    outcome: 'Faster customer replies and smoother daily operations without extra hiring.',
     timeline: '1–3 weeks build',
   },
   {
@@ -109,14 +109,14 @@ export const AGENCY_SERVICES: AgencyService[] = [
     title: 'Data Entry & Remote Operations',
     shortTitle: 'Data & Remote Ops',
     summary:
-      'Reliable back-office cataloging, school/college bulk ID data formatting, Excel automation cleanup, and ongoing website content management.',
+      'Reliable back-office cataloging, school and college bulk ID data formatting, Excel cleanup, and ongoing content updates.',
     deliverables: [
-      'Structured Excel cleaning for bulk ID card & exam batches',
-      'E-commerce SKU uploading, metadata tagging & image prep',
-      'Bilingual Hindi/English document typing & formatting',
-      'Ongoing monthly retainer support for agencies & institutions',
+      'Clean Excel formatting for bulk ID card & exam batches',
+      'Product catalog uploading, tagging & image preparation',
+      'Hindi & English document typing and formatting',
+      'Ongoing monthly support for agencies & institutes',
     ],
-    outcome: 'Clean, validated operational data ready for print, import, or marketing campaigns.',
+    outcome: 'Accurate, ready-to-use data prepared cleanly for print, import, or campaigns.',
     timeline: 'Ongoing or per-batch',
   },
 ];
@@ -124,35 +124,35 @@ export const AGENCY_SERVICES: AgencyService[] = [
 export const ECOSYSTEM_STEPS = [
   {
     index: '01',
-    title: 'Free & ₹5 Utility Tools',
+    title: 'Quick Utility Tools',
     description:
-      'High-intent Indian job seekers, students, and cyber café operators discover DreamPixel through fast everyday utilities.',
+      'Fast, everyday online tools built for students, job seekers, designers, and cyber café desks.',
     href: '/tools',
-    linkLabel: 'Explore Tools Hub',
+    linkLabel: 'Explore Tools',
   },
   {
     index: '02',
-    title: 'Digital Products Shop',
+    title: 'Digital Shop',
     description:
-      'Designers and CSC operators buy verified PSD templates, Photoshop actions, Excel packs, and ready automation kits.',
+      'Ready-to-use PSD templates, Photoshop actions, Excel trackers, and practical workflow kits.',
     href: '/shop',
-    linkLabel: 'Browse Digital Shop',
+    linkLabel: 'Browse Shop',
   },
   {
     index: '03',
-    title: 'Pro Subdomain Software',
+    title: 'Pro Business Software',
     description:
-      'Schools, printers, and studios activate Bulk ID Card Maker and future SaaS tools with one central license key.',
+      'Time-saving software for schools, printers, and coaching institutes—starting with Bulk ID Card Maker.',
     href: '/apps',
-    linkLabel: 'View Pro Software',
+    linkLabel: 'View Software',
   },
   {
     index: '04',
-    title: 'Agency Growth Systems',
+    title: 'Agency Growth Partner',
     description:
-      'Businesses scale with custom Next.js storefronts, Meta/Google Ads campaigns, AI workflows, and remote operations.',
+      'Custom websites, ad campaigns, automation, and remote operations to grow your business steadily.',
     href: '/services',
-    linkLabel: 'Partner With Us',
+    linkLabel: 'See Services',
   },
 ];
 
@@ -160,55 +160,55 @@ export const TOOL_SHELLS: ToolShellDef[] = [
   {
     slug: 'cv-maker',
     title: 'Instant CV & Resume Maker',
-    category: 'Career Utility',
-    pricingLabel: '₹5 No-DB PDF Flow',
-    tagline: 'Clean, ATS-ready Indian job resumes generated directly in your browser without storing personal data.',
+    category: 'Career Tool',
+    pricingLabel: 'Live · Free PDF',
+    tagline: 'Clean, job-ready Indian resumes crafted right on your phone or laptop while keeping your details private.',
     description:
-      'Workspace shell prepared for the privacy-first CV Maker engine. Personal details stay strictly inside the visitor session—zero database storage required—with a planned ₹5 instant PDF export unlock via Razorpay/Cashfree.',
+      'Build crisp A4 resumes in minutes with modern, classic, or compact layouts—no account required and zero data uploaded.',
     workflowSteps: [
-      { title: 'Select Resume Layout', detail: 'Choose from clean single-column fresher, experienced, or Sarkari bio formats.' },
-      { title: 'Fill Profile Sections', detail: 'Enter education, skills, work experience, and optional passport photo locally.' },
-      { title: '₹5 Instant PDF Export', detail: 'Server-verified payment unlocks high-resolution A4 print PDF download with zero account clutter.' },
+      { title: 'Pick a Clean Layout', detail: 'Choose from modern, classic, or compact single-page formats.' },
+      { title: 'Add Your Details', detail: 'Fill in education, skills, work history, and an optional passport photo.' },
+      { title: 'Save / Print PDF', detail: 'Export a sharp, print-ready A4 PDF in one click right from your browser.' },
     ],
     faqs: [
       {
-        question: 'Does DreamPixel store my resume or phone number on the server?',
-        answer: 'No. The upcoming CV Maker engine runs using a No-DB client-side PDF architecture so personal information stays on your device.',
+        question: 'Is my personal resume data saved online?',
+        answer: 'No. Your details stay strictly on your own device so your phone number and address remain private.',
       },
       {
-        question: 'When will the PDF export engine go live?',
-        answer: 'This route is the production-ready workspace shell. The interactive CV editor and payment unlock will mount inside the frame above in the next release.',
+        question: 'Will it work smoothly on Android phones?',
+        answer: 'Yes. Use the Edit and Preview toggle on mobile to review your resume and save it as a clean PDF.',
       },
       {
-        question: 'Will it work smoothly on Android mobile browsers?',
-        answer: 'Yes. The layout is designed mobile-first for Indian 4G/5G networks with instant preview and lightweight export.',
+        question: 'How do I download the resume as a PDF?',
+        answer: 'Click "Save / Print PDF" and select "Save as PDF" as the destination in your browser print dialog.',
       },
     ],
-    seoTitle: 'Online CV & Resume Maker (₹5 PDF Download)',
+    seoTitle: 'Online CV & Resume Maker (Free PDF Download)',
     seoDescription:
-      'Create clean, ATS-friendly Indian resumes and CVs directly in your browser with zero database storage.',
+      'Create clean, ATS-friendly Indian resumes and CVs directly in your browser with full privacy.',
   },
   {
     slug: 'unicode-krutidev',
     title: 'Unicode to KrutiDev Converter',
-    category: 'Hindi Typing Utility',
-    pricingLabel: 'Free Browser Tool',
-    tagline: 'Fast, accurate Mangal Unicode to KrutiDev 010 conversion built for DTP operators, CSC centers, and exam typists.',
+    category: 'Hindi Typing Tool',
+    pricingLabel: 'Free Tool',
+    tagline: 'Quick, accurate Mangal Unicode to KrutiDev 010 conversion built for DTP operators, printers, and CSC desks.',
     description:
-      'Workspace shell reserved for the dual-pane Unicode (Mangal) ↔ KrutiDev 010 converter engine with clipboard copy, matra accuracy rules, and Hindi print formatting.',
+      'Bilingual Hindi font converter with clean half-character mapping, accurate matra handling, and one-click copy for PageMaker and CorelDRAW.',
     workflowSteps: [
-      { title: 'Paste Hindi Text', detail: 'Drop Unicode (Mangal) or KrutiDev 010 text into the source pane.' },
-      { title: 'Instant Mapping Engine', detail: 'Local glyph conversion engine resolves half-characters and matra reordering automatically.' },
-      { title: 'Copy for PageMaker / Corel', detail: 'One-click copy prepared for desktop publishing and printing press workflows.' },
+      { title: 'Paste Hindi Text', detail: 'Paste Mangal Unicode or KrutiDev 010 text into the input box.' },
+      { title: 'Accurate Conversion', detail: 'Matras and half-letters convert cleanly in a single click.' },
+      { title: 'Copy for Print Work', detail: 'Take your converted text straight into PageMaker, CorelDRAW, or Word.' },
     ],
     faqs: [
       {
-        question: 'Will this converter work offline once loaded?',
-        answer: 'Yes, the planned conversion logic executes purely in the browser without uploading your Hindi documents.',
+        question: 'Are my typed documents uploaded anywhere?',
+        answer: 'No. Conversions happen directly on your device so your client letters and documents remain private.',
       },
       {
-        question: 'Which fonts will be supported?',
-        answer: 'Phase 1 targets Mangal (Unicode) and KrutiDev 010, with Chanakya and DevLys planned afterward.',
+        question: 'Which Hindi fonts will be supported?',
+        answer: 'We are starting with Mangal (Unicode) and KrutiDev 010, followed by Chanakya and DevLys.',
       },
     ],
     seoTitle: 'Unicode to KrutiDev 010 Converter Online',
@@ -218,51 +218,51 @@ export const TOOL_SHELLS: ToolShellDef[] = [
   {
     slug: 'image-converter',
     title: 'Image Format & WebP Converter',
-    category: 'Media Utility',
-    pricingLabel: 'Free Browser Tool',
-    tagline: 'Convert JPG, PNG, and WebP assets locally in your browser with target quality controls and zero server uploads.',
+    category: 'Photo Tool',
+    pricingLabel: 'Free Tool',
+    tagline: 'Shrink and convert JPG, PNG, and WebP photos quickly without losing crispness or adding watermarks.',
     description:
-      'Workspace shell designed to host the client-side image compression and format conversion engine for designers, e-commerce sellers, and bloggers.',
+      'Built for bloggers, e-commerce sellers, and designers who want lighter website images instantly without waiting for slow uploads.',
     workflowSteps: [
-      { title: 'Drop Source Images', detail: 'Select single or batch JPG, PNG, or WebP files securely on-device.' },
-      { title: 'Pick Output Format & Quality', detail: 'Target WebP, JPG, or PNG with clear file size reduction feedback.' },
-      { title: 'Download Optimized Assets', detail: 'Export clean web-ready images without watermarks or server storage.' },
+      { title: 'Choose Your Images', detail: 'Pick one or multiple JPG, PNG, or WebP photos from your device.' },
+      { title: 'Select Format & Quality', detail: 'Pick your output format and see the exact size saved immediately.' },
+      { title: 'Save Instantly', detail: 'Download clean, watermark-free images ready for websites or portals.' },
     ],
     faqs: [
       {
-        question: 'Are my photos uploaded to DreamPixel servers?',
-        answer: 'No. Browser-side conversion ensures your client photos and banners remain private on your device.',
+        question: 'Are my client photos kept private?',
+        answer: 'Yes. Photos stay on your phone or computer during conversion—nothing is stored online.',
       },
       {
-        question: 'Why convert images to WebP?',
-        answer: 'WebP typically reduces file weight by 30–60% over JPEG/PNG, dramatically improving load times on Indian mobile networks.',
+        question: 'Why switch images to WebP?',
+        answer: 'WebP keeps photos looking sharp while making them 30–60% smaller so your website opens much faster.',
       },
     ],
     seoTitle: 'Online JPG, PNG to WebP Image Converter',
     seoDescription:
-      'Compress and convert images to WebP, JPG, or PNG right inside your browser with privacy-first speed.',
+      'Compress and convert images to WebP, JPG, or PNG right inside your browser with speed and privacy.',
   },
   {
     slug: 'biodata-maker',
     title: 'Marriage & Personal Biodata Maker',
-    category: 'Personal Utility',
-    pricingLabel: 'Free Preview · ₹5 HD Export',
-    tagline: 'Clean Hindi and English biodata layouts tailored for Indian families, ready to print or share on WhatsApp.',
+    category: 'Personal Tool',
+    pricingLabel: 'Live · Free PDF',
+    tagline: 'Elegant Hindi and English biodata layouts tailored for Indian families, ready to print or share on WhatsApp.',
     description:
-      'Workspace shell prepared for the Biodata Maker mounting canvas, supporting structured personal, family, education, and contact sections with print-grade PDF export.',
+      'Create a classic bordered or modern minimal family biodata in English or Hindi directly inside your browser.',
     workflowSteps: [
-      { title: 'Pick Cultural Frame', detail: 'Select minimal classic, bordered print, or modern clean two-column style.' },
-      { title: 'Enter Family & Career Details', detail: 'Add optional photo and customize visible fields cleanly.' },
-      { title: 'Export Print-Ready PDF', detail: 'Download crisp A4 PDF or WhatsApp-friendly image without registration.' },
+      { title: 'Select a Design', detail: 'Choose classic traditional, bordered print, or clean modern layout.' },
+      { title: 'Add Family Details', detail: 'Fill in personal, education, career, and family details with an optional photo.' },
+      { title: 'Download & Share', detail: 'Save a crisp A4 PDF or image ready for WhatsApp sharing and printing.' },
     ],
     faqs: [
       {
-        question: 'Can I make biodata in Hindi as well as English?',
-        answer: 'Yes, the planned builder supports both English and Devanagari Hindi typography cleanly.',
+        question: 'Will Hindi and English both be supported?',
+        answer: 'Yes, you can prepare clean biodata layouts in both Devanagari Hindi and English.',
       },
       {
-        question: 'Is personal family data saved online?',
-        answer: 'No. All biodata fields will remain purely in local browser memory during creation.',
+        question: 'Is my family information stored?',
+        answer: 'No. Your biodata details stay private on your own device during creation.',
       },
     ],
     seoTitle: 'Marriage Biodata Maker in Hindi & English',
@@ -271,29 +271,29 @@ export const TOOL_SHELLS: ToolShellDef[] = [
   {
     slug: 'exam-photo-resizer',
     title: 'Sarkari Exam Photo & Signature Resizer',
-    category: 'Sarkari Jobs Utility',
-    pricingLabel: 'Free Browser Tool',
-    tagline: 'Exact pixel dimensions and KB size targets for SSC, Railway, UPSSSC, Banking, and State PSC application uploads.',
+    category: 'Exam Utility',
+    pricingLabel: 'Free Tool',
+    tagline: 'Exact pixel dimensions and KB limits for SSC, Railway, UPSSSC, Banking, and State PSC application uploads.',
     description:
-      'Workspace shell for the Exam Photo & Signature Resizer tailored to Indian government portal specs—optional name/date strip on photo and exact KB compression.',
+      'Built to help students and cyber café operators stop fighting form upload rejections—with quick presets and optional name/date photo stamps.',
     workflowSteps: [
-      { title: 'Choose Exam Preset', detail: 'Pick SSC, IBPS, Railway, or custom pixel/KB requirement.' },
-      { title: 'Crop & Fit Locally', detail: 'Frame face or signature cleanly and optionally stamp photo date.' },
-      { title: 'Download Exact KB File', detail: 'Save portal-ready JPEG meeting minimum and maximum KB boundaries.' },
+      { title: 'Pick Exam Preset', detail: 'Select SSC, Railway, IBPS, or enter a custom KB and pixel limit.' },
+      { title: 'Crop & Fit Photo', detail: 'Align face or signature cleanly and optionally add photo date.' },
+      { title: 'Download Ready File', detail: 'Save a portal-ready image that passes size rules on the first try.' },
     ],
     faqs: [
       {
-        question: 'Why do government form portals reject uploaded photos?',
-        answer: 'Most rejections happen due to wrong pixel aspect ratios, file size above 50 KB / 20 KB, or missing date-of-photo stamps.',
+        question: 'Why do exam portals reject uploaded photos?',
+        answer: 'Usually because of wrong dimensions, file size over 20–50 KB, or a missing date-of-photo label.',
       },
       {
-        question: 'Is this tool built for cyber café operators?',
-        answer: 'Yes, fast preset selection helps CSC and cyber café desks process dozens of student applications quickly.',
+        question: 'Is it helpful for cyber café desks?',
+        answer: 'Yes—one-tap presets make resizing dozens of student applications much faster.',
       },
     ],
     seoTitle: 'Sarkari Exam Photo & Signature Resizer (Exact KB)',
     seoDescription:
-      'Resize passport photos and signatures to exact SSC, Railway, and PSC dimensions and KB limits inside your browser.',
+      'Resize passport photos and signatures to exact SSC, Railway, and PSC dimensions and KB limits easily.',
   },
 ];
 
@@ -302,17 +302,17 @@ export const PRO_APPS: ProAppDef[] = [
     slug: 'idcard-maker',
     name: 'Bulk Hindi & English ID Card Maker',
     subdomain: 'idcard.dreampixeltechnology.in',
-    statusLabel: 'Live Subdomain App',
-    tagline: 'Generate hundreds of print-ready school, college, and corporate ID cards from Excel with Hindi & English typography.',
+    statusLabel: 'Live Software',
+    tagline: 'Generate hundreds of print-ready school, college, and office ID cards from Excel with crisp Hindi & English fonts.',
     description:
-      'Engineered for printing presses, schools, coaching institutes, and CSC centers. Upload an Excel sheet + photo folder, bind your DreamPixel Central License Key, and export crisp A4/CR80 sheets ready for lamination or PVC printing.',
+      'Built for printing presses, schools, coaching institutes, and CSC centers. Upload your Excel sheet and student photos, activate with your DreamPixel license key, and export print-ready A4 or PVC sheets in minutes.',
     highlights: [
-      'Bilingual Hindi (Unicode/Mangal) & English auto-fit templates',
-      'Bulk Excel mapping with photo matching & barcode/QR hooks',
-      'CR80 PVC and A4 multi-card print sheet output',
-      'Verified in real time via central license API credits',
+      'Clean Hindi (Mangal) & English auto-fit typography',
+      'Bulk Excel import with photo matching & QR/barcode support',
+      'CR80 PVC and A4 multi-card print sheet export',
+      'Simple credit tracking & instant key activation',
     ],
-    planNote: 'Activated via License Key from DreamPixel Shop',
+    planNote: 'Activated via DreamPixel License Key',
     externalUrl: 'https://idcard.dreampixeltechnology.in',
     image: '/images/app-idcard-preview.webp',
   },
@@ -320,32 +320,32 @@ export const PRO_APPS: ProAppDef[] = [
     slug: 'admit-card-maker',
     name: 'Bulk Admit Card & Hall Ticket Maker',
     subdomain: 'admit.dreampixeltechnology.in',
-    statusLabel: 'Planned Release',
-    tagline: 'Automated roll-number allocation, exam center mapping, and batch PDF hall tickets for schools and coaching centers.',
+    statusLabel: 'Coming Soon',
+    tagline: 'Automatic roll numbers, exam center mapping, and batch PDF hall tickets for schools and coaching centers.',
     description:
-      'Designed to pair with the same DreamPixel central licensing engine so printing partners can manage exam seasons from one client dashboard.',
+      'Pairs with your existing DreamPixel account so printing partners can sail through busy exam seasons effortlessly.',
     highlights: [
-      'Batch roll number & seat matrix generator',
-      'School logo, principal signature & watermark placement',
-      'One-click ZIP or combined duplex PDF output',
+      'Batch roll number & seating matrix generator',
+      'School logo, signature & watermark placement',
+      'One-click combined duplex PDF output',
     ],
-    planNote: 'Uses unified DreamPixel License Keys',
+    planNote: 'Works with your DreamPixel License Key',
     externalUrl: null,
   },
   {
     slug: 'certificate-maker',
     name: 'Bulk Certificate & Diploma Generator',
     subdomain: 'cert.dreampixeltechnology.in',
-    statusLabel: 'Planned Release',
-    tagline: 'Professional participation, course completion, and merit certificates exported in bulk with QR verification IDs.',
+    statusLabel: 'Coming Soon',
+    tagline: 'Professional participation, course completion, and merit certificates generated in bulk with serial IDs.',
     description:
-      'Ideal for computer training institutes, NGOs, workshops, and academies issuing verified digital and printable certificates at scale.',
+      'Made for computer training institutes, workshops, NGOs, and academies issuing crisp digital and printable certificates at scale.',
     highlights: [
-      'Custom typography alignment for Hindi & English names',
-      'Unique serial ID stamping per recipient',
-      'High-DPI print PNG/PDF batch packaging',
+      'Balanced alignment for Hindi & English names',
+      'Unique serial ID printed per recipient',
+      'High-resolution print-ready PDF batch export',
     ],
-    planNote: 'Uses unified DreamPixel License Keys',
+    planNote: 'Works with your DreamPixel License Key',
     externalUrl: null,
   },
 ];
@@ -354,20 +354,20 @@ export const CASE_STUDIES = [
   {
     index: '01',
     client: 'Regional Healthcare Clinic',
-    scope: 'Digital Marketing · Funnel Engineering',
+    scope: 'Digital Marketing · Lead Funnel',
     metric: '3.4× Monthly Patient Enquiries',
     detail:
-      'Rebuilt mobile landing experience with Google Search + WhatsApp click routing across a 90-day regional growth campaign.',
+      'Redesigned the mobile booking flow with focused Search Ads and direct WhatsApp enquiries over a 90-day campaign.',
     image: '/images/case-study-growth.webp',
     imageAlt: 'Digital agency team reviewing growth analytics in a modern glass office',
   },
   {
     index: '02',
     client: 'Print & ID Solutions Studio',
-    scope: 'Web Platform · Automation Software',
+    scope: 'Automation · Bulk ID Software',
     metric: '80% Less Manual Design Time',
     detail:
-      'Replaced repetitive CorelDRAW card editing with structured Excel-to-ID workflows serving local schools every academic session.',
+      'Replaced hours of repetitive card editing with structured Excel-to-ID workflows serving local schools every academic season.',
     image: '/images/case-study-ecommerce.webp',
     imageAlt: 'Minimal desk workspace displaying clean web storefront layout',
   },
@@ -392,7 +392,7 @@ export const SHOP_PREVIEW_COLLECTIONS = [
   {
     category: 'templates',
     label: 'Web & Brand Templates',
-    description: 'Clean landing kits, social media carousels, and pitch decks built for fast client handoff.',
+    description: 'Clean landing kits, social media carousels, and pitch decks built for fast handoff.',
   },
 ];
 
@@ -416,23 +416,23 @@ export const PRODUCT_CATEGORY_LABELS: Record<string, string> = {
 export const PROCESS_STEPS = [
   {
     index: '01',
-    title: 'Audit & Opportunity Map',
+    title: 'Understand & Plan',
     duration: 'Days 1–3',
     description:
-      'We inspect your current website speed, ad spend leaks, lead drop-offs, and competitor search visibility to pinpoint high-ROI fixes first.',
+      'We review your current website, leads, and competitors to pinpoint the quickest wins that actually bring customers.',
   },
   {
     index: '02',
-    title: 'Build & Integrate Systems',
+    title: 'Design & Build',
     duration: 'Weeks 1–3',
     description:
-      'Clean mobile-first engineering, payment gateway wiring, automated WhatsApp follow-ups, and MySQL/R2 infrastructure built without bloat.',
+      'Clean mobile-friendly design, smooth payments, WhatsApp enquiry routing, and fast pages built around your goals.',
   },
   {
     index: '03',
-    title: 'Launch, Measure & Scale',
+    title: 'Launch & Grow',
     duration: 'Ongoing',
     description:
-      'Structured campaign testing, SEO article publishing, license tracking, and monthly optimization driven by real revenue and lead numbers.',
+      'Regular campaign optimization, helpful guides, and clear monthly progress updates focused on real business results.',
   },
 ];

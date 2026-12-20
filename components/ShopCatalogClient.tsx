@@ -47,7 +47,7 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
         if (cancelled) return;
         if (!res.ok) {
           setItems([]);
-          setError(data.error || 'Shop catalog is temporarily unavailable until Hostinger MySQL is connected.');
+          setError(data.error || 'Our shop catalog is temporarily refreshing. Please try again in a moment.');
           return;
         }
         setError(null);
@@ -56,7 +56,7 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
       .catch(() => {
         if (!cancelled) {
           setItems([]);
-          setError('Network error while connecting to the shop catalog.');
+          setError('Could not load products right now. Please check your internet connection.');
         }
       })
       .finally(() => {
@@ -92,9 +92,9 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
                 key={cat}
                 type="button"
                 onClick={() => handleCategoryChange(cat)}
-                className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-all duration-150 ${
                   active
-                    ? 'bg-[#0B1222] text-white'
+                    ? 'bg-[#0C1A33] text-white shadow-sm'
                     : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
                 }`}
               >
@@ -120,12 +120,12 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search PSDs, sheets, licenses..."
-              className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+              className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-3 text-sm text-[#0C1A33] placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
             />
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-[#4F46E5] px-4 py-2 text-sm font-semibold text-white hover:bg-[#4338CA] transition-colors"
+            className="rounded-lg bg-[#0C1A33] px-4 py-2 text-sm font-semibold text-white hover:bg-[#172A4F] transition-colors"
           >
             Search
           </button>
@@ -136,7 +136,7 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
 
       {!loading && error && (
         <ErrorStateCard
-          title="Database connection required"
+          title="Store temporarily refreshing"
           message={error}
           onRetry={handleRetry}
           tone="light"
@@ -145,8 +145,8 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
 
       {!loading && !error && items.length === 0 && (
         <EmptyStateCard
-          title="No published products yet"
-          description="Once products are published in your Hostinger MySQL database with Cloudflare R2 preview URLs, they will appear here automatically."
+          title="New packs arriving soon"
+          description="We are updating our latest templates, Excel sheets, and software licenses. Check back shortly or contact us on WhatsApp."
           tone="light"
         />
       )}
@@ -174,7 +174,7 @@ export default function ShopCatalogClient({ initialCategory = 'all' }: { initial
                 )}
               </div>
               <div className="flex flex-1 flex-col p-5">
-                <p className="font-mono text-[11px] uppercase tracking-wider text-[#4F46E5] mb-1.5">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#F97316] mb-1.5">
                   {PRODUCT_CATEGORY_LABELS[product.category] || product.category}
                   {product.file_format ? ` · ${product.file_format}` : ''}
                 </p>

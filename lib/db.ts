@@ -95,7 +95,7 @@ export function getDbPool(): Pool {
   const options = buildPoolOptions();
   if (!options) {
     throw new DatabaseUnavailableError(
-      'MySQL database is not connected yet. Configure DATABASE_URL or DB_HOST, DB_PORT, DB_NAME, DB_USER, and DB_PASS on the server.',
+      'This section is temporarily unavailable while updates are in progress. Please try again shortly.',
       'DB_NOT_CONFIGURED'
     );
   }
@@ -121,7 +121,7 @@ export async function dbQuery<T extends RowDataPacket[]>(
       errno: (err as { errno?: number })?.errno,
     });
     throw new DatabaseUnavailableError(
-      'Unable to reach the MySQL database right now. Verify your Hostinger database connection and imported schema.',
+      'Unable to load this information right now. Please try again in a moment.',
       'DB_QUERY_FAILED'
     );
   }
@@ -145,7 +145,7 @@ export async function dbExecute(
       errno: (err as { errno?: number })?.errno,
     });
     throw new DatabaseUnavailableError(
-      'Unable to write to the MySQL database right now. Please try again once the database connection is active.',
+      'We could not save your request right now. Please try again in a moment.',
       'DB_WRITE_FAILED'
     );
   }
@@ -163,7 +163,7 @@ export async function withTransaction<T>(
       code: (err as { code?: string })?.code ?? 'UNKNOWN',
     });
     throw new DatabaseUnavailableError(
-      'Unable to connect to MySQL to complete this transaction.',
+      'We could not complete your request right now. Please try again in a moment.',
       'DB_CONNECTION_FAILED'
     );
   }

@@ -13,24 +13,46 @@ export class PaymentGatewayError extends Error {
   }
 }
 
+export type PaymentMode = 'sandbox' | 'production';
+
 export function getActivePaymentGateway(): PaymentGateway {
   return process.env.PAYMENT_GATEWAY?.trim().toLowerCase() === 'cashfree' ? 'cashfree' : 'razorpay';
 }
 
+export function getPaymentMode(): PaymentMode {
+  return process.env.PAYMENT_MODE?.trim().toLowerCase() === 'production' ? 'production' : 'sandbox';
+}
+
+export function getGatewayMode(gateway: PaymentGateway): PaymentMode {
+  if (gateway === 'razorpay') {
+    const keyId = process.env.RAZORPAY_KEY_ID?.trim() || '';
+    if (keyId.startsWith('rzp_test_')) return 'sandbox';
+    if (keyId.startsWith('rzp_live_') && getPaymentMode() === 'production') return 'production';
+    return 'sandbox';
+  }
+  return process.env.CASHFREE_ENV?.trim().toLowerCase() === 'production' && getPaymentMode() === 'production'
+    ? 'production'
+    : 'sandbox';
+}
+
 export function isGatewayConfigured(gateway: PaymentGateway): boolean {
   if (gateway === 'razorpay') {
+    const keyId = process.env.RAZORPAY_KEY_ID?.trim() || '';
+    const secret = process.env.RAZORPAY_KEY_SECRET?.trim() || '';
     return Boolean(
-      process.env.RAZORPAY_KEY_ID?.trim() &&
-        !process.env.RAZORPAY_KEY_ID.includes('REPLACE_ME') &&
-        process.env.RAZORPAY_KEY_SECRET?.trim() &&
-        !process.env.RAZORPAY_KEY_SECRET.includes('REPLACE_ME')
+      keyId &&
+        !keyId.includes('REPLACE_ME') &&
+        secret &&
+        !secret.includes('REPLACE_ME')
     );
   }
+  const appId = process.env.CASHFREE_APP_ID?.trim() || '';
+  const secret = process.env.CASHFREE_SECRET_KEY?.trim() || '';
   return Boolean(
-    process.env.CASHFREE_APP_ID?.trim() &&
-      !process.env.CASHFREE_APP_ID.includes('REPLACE_ME') &&
-      process.env.CASHFREE_SECRET_KEY?.trim() &&
-      !process.env.CASHFREE_SECRET_KEY.includes('REPLACE_ME')
+    appId &&
+      !appId.includes('REPLACE_ME') &&
+      secret &&
+      !secret.includes('REPLACE_ME')
   );
 }
 
@@ -45,17 +67,25 @@ export async function createGatewayOrder(input: {
 }) {
   if (!isGatewayConfigured(input.gateway)) {
     throw new PaymentGatewayError(
-      `${input.gateway === 'razorpay' ? 'Razorpay' : 'Cashfree'} credentials are not configured on the server yet.`,
+      `${input.gateway === 'razorpay' ? 'Razorpay' : 'Cashfree'} test/live credentials are not configured on the server yet.`,
       503
     );
   }
 
   const amountSubunits = Math.round(input.amountInr * 100);
+  const gatewayMode = getGatewayMode(input.gateway);
 
   if (input.gateway === 'razorpay') {
     const keyId = process.env.RAZORPAY_KEY_ID!.trim();
     const keySecret = process.env.RAZORPAY_KEY_SECRET!.trim();
     const authHeader = Buffer.from(`${keyId}:${keySecret}`).toString('base64');
+
+    if (getPaymentMode() === 'sandbox' && keyId.startsWith('rzp_live_')) {
+      throw new PaymentGatewayError(
+        'Refusing to use live Razorpay keys while PAYMENT_MODE is set to sandbox. Use rzp_test_* keys for testing.',
+        400
+      );
+    }
 
     const res = await fetch('https://api.razorpay.com/v1/orders', {
       method: 'POST',
@@ -81,14 +111,14 @@ export async function createGatewayOrder(input: {
         publicKeyId: keyId,
         amountSubunits,
         currency: 'INR' as const,
-        environment: (keyId.startsWith('rzp_live_') ? 'production' : 'sandbox') as 'production' | 'sandbox',
+        environment: gatewayMode,
       },
     };
   }
 
   const appId = process.env.CASHFREE_APP_ID!.trim();
   const secretKey = process.env.CASHFREE_SECRET_KEY!.trim();
-  const isProd = process.env.CASHFREE_ENV === 'production';
+  const isProd = gatewayMode === 'production';
   const baseUrl = isProd ? 'https://api.cashfree.com/pg' : 'https://sandbox.cashfree.com/pg';
   const returnUrl = `${(process.env.APP_URL || 'https://dreampixeltechnology.in').replace(/\/$/, '')}/checkout?order_id=${encodeURIComponent(input.orderNumber)}`;
 

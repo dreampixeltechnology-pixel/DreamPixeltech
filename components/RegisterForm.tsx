@@ -41,30 +41,33 @@ export default function RegisterForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-2xl border border-slate-800 bg-[#0B1222] p-6 sm:p-8 shadow-xl space-y-5">
+    <form onSubmit={handleSubmit} className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm space-y-5">
       <div>
-        <h1 className="text-2xl font-bold text-white">Create your account</h1>
-        <p className="mt-1.5 text-sm text-slate-400">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F97316] mb-1.5">
+          Get Started
+        </p>
+        <h1 className="text-2xl font-bold tracking-[-0.02em] text-[#0C1A33]">Create your account</h1>
+        <p className="mt-1.5 text-sm text-slate-600">
           Register as a Client or apply as a Shopkeeper / Digital Vendor.
         </p>
       </div>
 
       {done && (
         <SuccessNotice
-          tone="dark"
+          tone="light"
           title="Account registered"
           message="You can now sign in from the login page with your email and password."
         />
       )}
 
       {error && (
-        <div className="rounded-lg border border-amber-500/40 bg-amber-950/30 px-4 py-3 text-sm text-amber-200" role="alert">
+        <div className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900" role="alert">
           {error}
         </div>
       )}
 
       <div>
-        <label htmlFor="reg-name" className="block text-sm font-medium text-slate-200 mb-1.5">
+        <label htmlFor="reg-name" className="block text-sm font-medium text-slate-700 mb-1.5">
           Full Name
         </label>
         <input
@@ -73,12 +76,12 @@ export default function RegisterForm() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full rounded-lg border border-slate-700 bg-[#060A14] px-3.5 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/25"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0C1A33] focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
         />
       </div>
 
       <div>
-        <label htmlFor="reg-email" className="block text-sm font-medium text-slate-200 mb-1.5">
+        <label htmlFor="reg-email" className="block text-sm font-medium text-slate-700 mb-1.5">
           Email Address
         </label>
         <input
@@ -87,13 +90,13 @@ export default function RegisterForm() {
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full rounded-lg border border-slate-700 bg-[#060A14] px-3.5 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/25"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0C1A33] focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
         />
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="reg-phone" className="block text-sm font-medium text-slate-200 mb-1.5">
+          <label htmlFor="reg-phone" className="block text-sm font-medium text-slate-700 mb-1.5">
             Phone (optional)
           </label>
           <input
@@ -101,18 +104,18 @@ export default function RegisterForm() {
             type="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className="w-full rounded-lg border border-slate-700 bg-[#060A14] px-3.5 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/25"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0C1A33] focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           />
         </div>
         <div>
-          <label htmlFor="reg-type" className="block text-sm font-medium text-slate-200 mb-1.5">
+          <label htmlFor="reg-type" className="block text-sm font-medium text-slate-700 mb-1.5">
             Account Type
           </label>
           <select
             id="reg-type"
             value={accountType}
             onChange={(e) => setAccountType(e.target.value === 'shopkeeper' ? 'shopkeeper' : 'client')}
-            className="w-full rounded-lg border border-slate-700 bg-[#060A14] px-3.5 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/25"
+            className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0C1A33] focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
           >
             <option value="client">Client / Buyer</option>
             <option value="shopkeeper">Shopkeeper / Vendor</option>
@@ -121,7 +124,7 @@ export default function RegisterForm() {
       </div>
 
       <div>
-        <label htmlFor="reg-password" className="block text-sm font-medium text-slate-200 mb-1.5">
+        <label htmlFor="reg-password" className="block text-sm font-medium text-slate-700 mb-1.5">
           Password (8+ characters)
         </label>
         <input
@@ -131,22 +134,22 @@ export default function RegisterForm() {
           minLength={8}
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-          className="w-full rounded-lg border border-slate-700 bg-[#060A14] px-3.5 py-2.5 text-sm text-white focus:border-[#06B6D4] focus:outline-none focus:ring-2 focus:ring-[#06B6D4]/25"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#0C1A33] focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
         />
       </div>
 
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F97316] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#EA580C] disabled:opacity-60"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#0C1A33] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#172A4F] disabled:opacity-60"
       >
-        {submitting ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : <UserPlus className="h-4 w-4" aria-hidden="true" />}
+        {submitting ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : <UserPlus className="h-4 w-4 text-[#F97316]" aria-hidden="true" />}
         Create Account
       </button>
 
-      <p className="text-center text-sm text-slate-400">
+      <p className="text-center text-sm text-slate-600">
         Already registered?{' '}
-        <Link href="/login" className="font-semibold text-[#06B6D4] hover:text-white">
+        <Link href="/login" className="font-semibold text-[#F97316] hover:text-[#EA580C]">
           Sign in
         </Link>
       </p>

@@ -7,23 +7,22 @@ import { PRO_APPS } from '@/lib/site-data';
 export const metadata: Metadata = {
   title: 'Pro Subdomain Software & Licensing',
   description:
-    'Explore DreamPixel subdomain software including Bulk Hindi & English ID Card Maker powered by the Central License API.',
+    'Explore DreamPixel software apps including Bulk Hindi & English ID Card Maker with simple license activation.',
 };
 
 export default function AppsPage() {
   return (
-    <div className="bg-[#F8FAFC] text-slate-900">
-      <section className="bg-obsidian-grid border-b border-slate-800 text-white">
+    <div className="bg-white text-[#0C1A33]">
+      <section className="bg-[#F7F8FA] border-b border-slate-200 text-[#0C1A33]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#06B6D4] mb-3">
-            Central Licensing Ecosystem
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#F97316] mb-3">
+            Software Ecosystem
           </p>
-          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white max-w-3xl">
-            Subdomain software built for schools, printers &amp; CSC centers
+          <h1 className="text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-[#0C1A33] max-w-3xl">
+            Business software built for schools, printers &amp; CSC centers
           </h1>
-          <p className="mt-4 max-w-2xl text-base text-slate-300 leading-relaxed">
-            Every pro app verifies license keys, expiry dates, and credit balances against one central endpoint:{' '}
-            <code className="font-mono text-xs text-[#F97316]">POST /api/license/verify</code>.
+          <p className="mt-4 max-w-2xl text-base text-slate-600 leading-relaxed">
+            Activate and manage your software licenses, credits, and validity from one simple DreamPixel account.
           </p>
         </div>
       </section>
@@ -35,7 +34,7 @@ export default function AppsPage() {
             className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12"
           >
             {app.image && (
-              <div className="relative aspect-[4/3] lg:aspect-auto lg:col-span-5 bg-[#060A14]">
+              <div className="relative aspect-[4/3] lg:aspect-auto lg:col-span-5 bg-[#F7F8FA]">
                 <Image
                   src={app.image}
                   alt={app.name}
@@ -59,7 +58,7 @@ export default function AppsPage() {
                 <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 pt-2">
                   {app.highlights.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm text-slate-700">
-                      <Check className="h-4 w-4 shrink-0 text-[#4F46E5] mt-0.5" aria-hidden="true" />
+                      <Check className="h-4 w-4 shrink-0 text-[#F97316] mt-0.5" aria-hidden="true" />
                       <span>{item}</span>
                     </li>
                   ))}

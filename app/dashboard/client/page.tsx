@@ -14,7 +14,7 @@ export default async function ClientDashboardPage() {
   if (!session) redirect('/login');
 
   return (
-    <section className="bg-[#060A14] min-h-[75vh] py-12 px-4 sm:px-6 lg:px-8">
+    <section className="bg-[#F7F8FA] min-h-[75vh] py-12 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <DashboardShell scope="client" />
       </div>

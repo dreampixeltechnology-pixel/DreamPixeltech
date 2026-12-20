@@ -3,7 +3,7 @@ import CheckoutClient from '@/components/CheckoutClient';
 
 export const metadata: Metadata = {
   title: 'Checkout',
-  description: 'Server-verified digital product checkout supporting Razorpay and Cashfree.',
+  description: 'Fast and secure checkout using UPI, cards, wallets, or NetBanking.',
 };
 
 export default async function CheckoutPage({
@@ -13,13 +13,13 @@ export default async function CheckoutPage({
 }) {
   const resolved = await searchParams;
   return (
-    <div className="bg-[#F8FAFC] text-slate-900 min-h-[70vh]">
-      <section className="bg-obsidian-grid border-b border-slate-800 text-white">
+    <div className="bg-white text-[#0C1A33] min-h-[70vh]">
+      <section className="bg-[#F7F8FA] border-b border-slate-200 text-[#0C1A33]">
         <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
-          <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#06B6D4] mb-2">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#F97316] mb-2">
             Secure Checkout
           </p>
-          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-[#0C1A33]">
             Complete your digital order
           </h1>
         </div>

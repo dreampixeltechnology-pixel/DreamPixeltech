@@ -7,7 +7,7 @@ import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { SITE_CONFIG } from '@/lib/site-data';
 
 export const viewport: Viewport = {
-  themeColor: '#060a14',
+  themeColor: '#ffffff',
   width: 'device-width',
   initialScale: 1,
 };
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   keywords: [
     'DreamPixel Technology',
     'digital marketing agency India',
-    'Next.js web development',
+    'website development India',
     'AI automation workflows',
     'PSD templates shop',
     'bulk ID card maker',
@@ -59,16 +59,16 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         />
       </head>
-      <body suppressHydrationWarning className="min-h-screen flex flex-col bg-[#060A14] text-slate-100 antialiased">
+      <body suppressHydrationWarning className="min-h-screen flex flex-col bg-white text-[#0C1A33] antialiased">
         <AuthProvider>
           <Navbar />
           <main className="flex-1">{children}</main>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function RegisterPage() {
   return (
-    <section className="bg-obsidian-grid min-h-[75vh] flex items-center py-16 px-4 sm:px-6 lg:px-8">
+    <section className="bg-[#F7F8FA] min-h-[75vh] flex items-center py-16 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto w-full max-w-md">
         <RegisterForm />
       </div>

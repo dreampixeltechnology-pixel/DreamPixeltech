@@ -24,7 +24,7 @@ export default function RefundPolicyPage() {
           <h2 className="text-xl font-bold text-slate-900">3. Support Desk</h2>
           <p>
             Send your order number to{' '}
-            <a href={`mailto:${SITE_CONFIG.email}`} className="font-semibold text-[#4F46E5] underline">
+            <a href={`mailto:${SITE_CONFIG.email}`} className="font-semibold text-[#EA580C] underline">
               {SITE_CONFIG.email}
             </a>{' '}
             for resolution.

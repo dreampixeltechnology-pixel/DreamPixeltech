@@ -70,7 +70,7 @@ export default async function BlogDetailPage({
     if (err instanceof DatabaseUnavailableError) {
       dbError = err.message;
     } else {
-      dbError = 'Unable to load article from MySQL right now.';
+      dbError = 'Unable to load this article right now. Please try again in a moment.';
     }
   }
 
@@ -84,7 +84,7 @@ export default async function BlogDetailPage({
 
         {dbError && (
           <div className="rounded-2xl border border-amber-200 bg-amber-50 p-8 text-center">
-            <h1 className="text-xl font-bold text-slate-900">Database connection required</h1>
+            <h1 className="text-xl font-bold text-slate-900">Guides temporarily refreshing</h1>
             <p className="mt-2 text-sm text-slate-700">{dbError}</p>
           </div>
         )}
@@ -92,7 +92,7 @@ export default async function BlogDetailPage({
         {!dbError && !post && (
           <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
             <h1 className="text-2xl font-bold text-slate-900">Article not found</h1>
-            <p className="mt-2 text-sm text-slate-600">This guide is not currently published in the blog database.</p>
+            <p className="mt-2 text-sm text-slate-600">This guide is not currently available.</p>
           </div>
         )}
 
@@ -111,7 +111,7 @@ export default async function BlogDetailPage({
             )}
             <div className="p-6 sm:p-10 space-y-5">
               <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500">
-                <span className="font-mono uppercase tracking-wider text-[#4F46E5]">
+                <span className="font-semibold uppercase tracking-wider text-[#F97316]">
                   {BLOG_CATEGORY_LABELS[post.category] || post.category}
                 </span>
                 <span className="inline-flex items-center gap-1">

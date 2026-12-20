@@ -40,7 +40,7 @@ export default function BlogIndexClient() {
         if (cancelled) return;
         if (!res.ok) {
           setPosts([]);
-          setError(data.error || 'Blog articles are unavailable until Hostinger MySQL is connected.');
+          setError(data.error || 'Articles are temporarily unavailable. Please try again shortly.');
           return;
         }
         setError(null);
@@ -49,7 +49,7 @@ export default function BlogIndexClient() {
       .catch(() => {
         if (!cancelled) {
           setPosts([]);
-          setError('Network error while loading articles.');
+          setError('Could not load articles right now. Please check your internet connection.');
         }
       })
       .finally(() => {
@@ -77,9 +77,9 @@ export default function BlogIndexClient() {
               key={cat}
               type="button"
               onClick={() => handleCategory(cat)}
-              className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+              className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-all duration-150 ${
                 category === cat
-                  ? 'bg-[#0B1222] text-white'
+                  ? 'bg-[#0C1A33] text-white shadow-sm'
                   : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
               }`}
             >
@@ -104,12 +104,12 @@ export default function BlogIndexClient() {
               value={searchInput}
               onChange={(e) => setSearchInput(e.target.value)}
               placeholder="Search tutorials & guides..."
-              className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#4F46E5] focus:outline-none focus:ring-2 focus:ring-[#4F46E5]/20"
+              className="w-full rounded-lg border border-slate-300 bg-white py-2 pl-9 pr-3 text-sm text-[#0C1A33] placeholder:text-slate-400 focus:border-[#F97316] focus:outline-none focus:ring-2 focus:ring-[#F97316]/20"
             />
           </div>
           <button
             type="submit"
-            className="rounded-lg bg-[#4F46E5] px-4 py-2 text-sm font-semibold text-white hover:bg-[#4338CA]"
+            className="rounded-lg bg-[#0C1A33] px-4 py-2 text-sm font-semibold text-white hover:bg-[#172A4F]"
           >
             Search
           </button>
@@ -120,7 +120,7 @@ export default function BlogIndexClient() {
 
       {!loading && error && (
         <ErrorStateCard
-          title="Database connection required"
+          title="Guides temporarily refreshing"
           message={error}
           onRetry={() => {
             setLoading(true);
@@ -133,8 +133,8 @@ export default function BlogIndexClient() {
 
       {!loading && !error && posts.length === 0 && (
         <EmptyStateCard
-          title="No articles published yet"
-          description="Published articles stored in MySQL with Cloudflare R2 thumbnail URLs will render here automatically."
+          title="Fresh guides coming soon"
+          description="We are preparing practical tutorials on digital growth, CSC workflows, and exam tips. Check back shortly."
           tone="light"
         />
       )}
@@ -162,7 +162,7 @@ export default function BlogIndexClient() {
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <div className="flex items-center justify-between text-xs text-slate-500 mb-2">
-                  <span className="font-mono uppercase tracking-wider text-[#4F46E5]">
+                  <span className="font-semibold uppercase tracking-wider text-[#F97316]">
                     {BLOG_CATEGORY_LABELS[post.category] || post.category}
                   </span>
                   <span className="inline-flex items-center gap-1">
